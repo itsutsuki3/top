@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "top",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/shikishimap", "/shikishimap/*"]
+  },
+  "services": [
+    {
+      "binding": "SHIKISHIMAP",
+      "service": "shikishimap"
+    }
+  ]
+}
