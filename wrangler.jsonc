@@ -3,6 +3,13 @@
   "name": "top",
   "main": "worker.js",
   "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "sub.itsuki-campuslife.com/shikishimap*",
+      "zone_name": "itsuki-campuslife.com"
+    }
+  ],
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
